@@ -1,0 +1,1 @@
+Provide contact details like photo, Name, Phone Number, historys and other details
